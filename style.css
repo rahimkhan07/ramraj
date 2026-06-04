@@ -394,6 +394,14 @@ a  { text-decoration: none; }
     box-shadow: 0 8px 24px rgba(255,153,51,0.35);
 }
 
+/* When btn-secondary is inside light backgrounds (like owner card), darken the text */
+.owner-actions .btn-secondary {
+    color: var(--black-primary);
+}
+.owner-actions .btn-secondary:hover {
+    color: var(--white-primary);
+}
+
 /* ============================================
    SECTIONS – shared layout
    ============================================ */
